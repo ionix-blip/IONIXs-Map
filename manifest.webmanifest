@@ -1,0 +1,8 @@
+{
+  "name": "IONIXs Map",
+  "short_name": "Carta",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#182538",
+  "theme_color": "#202124"
+}
